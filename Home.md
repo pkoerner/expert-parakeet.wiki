@@ -6,3 +6,6 @@ Welcome to the expert-parakeet wiki!
 * Every implemented function should include a docstring
 * Branches should refer to its related issue by github's hashtag syntax
 * Implemented functionalities should be tested
+* The code should adhere to the format dictated by the [cljstyle](https://github.com/greglook/cljstyle)
+    * You can check if your code is compliant with the `clj -A:clj-format check` command
+    * You can fix your formatting by running `clj -A:format`
