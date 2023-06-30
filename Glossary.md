@@ -21,7 +21,7 @@
 | course                    | Refers to a university course. It has question-sets assigned to it.                                                       |                                                             |
 | course-name               | Name referring to a specific course                                                                                       |                                                             |
 | course-iteration                   | An iteration of a course in a certain semester.                                                                           |                                                             |
-| student                  | A user that is allowed to answer question-sets from certain classes.                                                     |                                                             |
+| student                  | A user that is allowed to answer question-sets from certain courses.                                                     |                                                             |
 | corrector                | A user that is allowed to evaluate question-sets answered by students.                                                   |                                                             |
 | correction               | A pair of a grading and a feedback given by a corrector to a certain answer.                                             |                                                             |
 | correction-set           | A collection of corrections of which correspond to a answer-set provided by the student.                                 | Automatic back reference to question-set. (Not implemented) |
