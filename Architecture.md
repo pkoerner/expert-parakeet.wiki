@@ -3,4 +3,6 @@
 It is necessary to decouple view from logic.
 Therefore a view should only be used to render input data.
 
+It was decided to implement an onion-like architecture.
+Layers shall be delimited by appropriate protocols.
 
