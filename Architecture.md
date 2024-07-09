@@ -1,6 +1,6 @@
 ### How is this app structured? 
 
-This app follows the onion architecture described in the talk [Consequential Clojure Architecture](https://www.youtube.com/watch?v=vf1GLAeT6V4&t=1793s). (BILD einfügen)
+This app follows the onion architecture described in the talk [Consequential Clojure Architecture](https://www.youtube.com/watch?v=vf1GLAeT6V4&t=1793s).
 
 The categorisation works the following way:
 
@@ -18,12 +18,31 @@ The database engine of choice is [Datahike](https://github.com/replikativ/datahi
 
 Currently there is neither a storage backend nor persistency.
 
-# Views
+### core.clj
 
+Contains the routes and the db initialisation. 
+If a route is called, the corresponding controller is called as well. E.g for `GET /question/:id` the `question-get` controller is called, together with the `question-service` as a parameter. It returns an html string.
+
+### Controller
+
+The controller function gets the request `req` and the service, it parses the request parameters and calls the correct service function.
+
+### Service
+Works as a glueing layer between controller and database. Calls the database and does some intern validation. Each service also implements the corresponding protocol.
+
+### View
+Renders the html view.
 It is necessary to decouple view from logic.
 Therefore a view should only be used to render input data.
 
-It was decided to implement an onion-like architecture.
+### domain.clj
+Contains the core logic of this application. Works across services, to for example calculate all the points for a question.
+
+### DB
+Contains the schema and dummy data for the app.
+
+### 
+
 Layers shall be delimited by appropriate protocols.
 At the beginning only a protocol to the DB is available.
 Later on protocols are added when domain logic is actually being executed.
