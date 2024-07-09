@@ -25,11 +25,12 @@
   - [x] Single Choice
   - [x] Multiple Choice
   - [ ] Attribution ([#5](https://github.com/pkoerner/expert-parakeet/issues/5))
-- [x] Create question ([#53](https://github.com/pkoerner/expert-parakeet/issues/53))
-- [x] Create question set ([#60](https://github.com/pkoerner/expert-parakeet/issues/60))
+- [x] Create question ([#100](https://github.com/pkoerner/expert-parakeet/issues/100))
+- [ ] Create question set ([#99](https://github.com/pkoerner/expert-parakeet/issues/99))
 
 ## Answers / Correction
 - [ ] Auto grading ([#6](https://github.com/pkoerner/expert-parakeet/issues/6))
 - [x] Corrector's view ([#9](https://github.com/pkoerner/expert-parakeet/issues/9))
-- [ ] Student's view ([#10](https://github.com/pkoerner/expert-parakeet/issues/10))
+  - [ ] Create new corrections ([#119](https://github.com/pkoerner/expert-parakeet/issues/119))
+- [x] Student's view ([#10](https://github.com/pkoerner/expert-parakeet/issues/10))
   - What about ([#28](https://github.com/pkoerner/expert-parakeet/issues/28))?
