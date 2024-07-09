@@ -1,14 +1,18 @@
 # Features
 
-## Login
+## User / Auth
 - [x] Login/Authenticate via GitHub OAuth
   - Mapping of GitHub-Id <-> User-Id
+- [ ] Platform/Global-Roles (exact spec is TODO)
+  - An administrator can create courses and course iterations and everything else an administrator for a course iteration can do
+  - Normal users can only do things in the course iterations they are a member of according to their role in it
 
 ## Course / Course iterations
 - [x] Create a new course
 - [x] Create a new course iteration
 - [x] Membership of user in course iteration
-- [x] Roles for a user within a course iteration
-  - `student`
-  - `corrector`
-  - `administrator`
+- [ ] Roles for a user within a course iteration (only partially implemented, exact spec is TODO)
+  - `student`: can answer question sets for the course iteration
+  - `corrector`: can evaluate answered question sets for the course iteration
+  - `administrator`: can modify users and question sets for the course iteration, can create questions and question sets
+    - should only be able to modify "own" questions and question sets, but who owns a question? -> the course?
