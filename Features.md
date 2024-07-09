@@ -20,7 +20,7 @@
   - [ ] Only the relevant views are available ([#27](https://github.com/pkoerner/expert-parakeet/issues/27))
 
 ## Question / Question sets
-- Different question types
+- Different question types ([#31](https://github.com/pkoerner/expert-parakeet/issues/31))
   - [x] Free Text
   - [x] Single Choice
   - [x] Multiple Choice
@@ -30,3 +30,4 @@
 - [ ] Auto grading ([#6](https://github.com/pkoerner/expert-parakeet/issues/6))
 - [x] Corrector's view ([#9](https://github.com/pkoerner/expert-parakeet/issues/9))
 - [ ] Student's view ([#10](https://github.com/pkoerner/expert-parakeet/issues/10))
+  - What about ([#28](https://github.com/pkoerner/expert-parakeet/issues/28))?
