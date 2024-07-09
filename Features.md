@@ -16,3 +16,7 @@
   - `corrector`: can evaluate answered question sets for the course iteration
   - `administrator`: can modify users and question sets for the course iteration, can create questions and question sets
     - should only be able to modify "own" questions and question sets, but who owns a question? -> the course?
+
+## Question / Question sets
+- Different question types
+  - [x] Free text
