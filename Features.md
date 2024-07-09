@@ -8,6 +8,7 @@
   - Normal users can only do things in the course iterations they are a member of according to their role in it
 
 ## Course / Course iterations
+- Course vs. Course iteration ([#7](https://github.com/pkoerner/expert-parakeet/issues/7))
 - [x] Create a new course
 - [x] Create a new course iteration
 - [x] Membership of user in course iteration
@@ -22,7 +23,7 @@
   - [x] Free Text
   - [x] Single Choice
   - [x] Multiple Choice
-  - [ ] Attribution (Zuordnungsfrage)
+  - [ ] Attribution ([#5](https://github.com/pkoerner/expert-parakeet/issues/5))
 
 ## Answers / Correction
 - [ ] Auto grading
