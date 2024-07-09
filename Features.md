@@ -8,7 +8,7 @@
   - Normal users can only do things in the course iterations they are a member of according to their role in it
 
 ## Course / Course iterations
-- Course vs. Course iteration ([#7](https://github.com/pkoerner/expert-parakeet/issues/7))
+- [x] Course vs. Course iteration ([#7](https://github.com/pkoerner/expert-parakeet/issues/7))
 - [x] Create a new course
 - [x] Create a new course iteration
 - [x] Membership of user in course iteration
@@ -17,6 +17,7 @@
   - `corrector`: can evaluate answered question sets for the course iteration
   - `administrator`: can modify users and question sets for the course iteration, can create questions and question sets
     - should only be able to modify "own" questions and question sets, but who owns a question? -> the course?
+  - [ ] Only the relevant views are available ([#27](https://github.com/pkoerner/expert-parakeet/issues/27))
 
 ## Question / Question sets
 - Different question types
@@ -26,4 +27,6 @@
   - [ ] Attribution ([#5](https://github.com/pkoerner/expert-parakeet/issues/5))
 
 ## Answers / Correction
-- [ ] Auto grading
+- [ ] Auto grading ([#6](https://github.com/pkoerner/expert-parakeet/issues/6))
+- [x] Corrector's view ([#9](https://github.com/pkoerner/expert-parakeet/issues/9))
+- [ ] Student's view ([#10](https://github.com/pkoerner/expert-parakeet/issues/10))
