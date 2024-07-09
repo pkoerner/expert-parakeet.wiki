@@ -19,4 +19,10 @@
 
 ## Question / Question sets
 - Different question types
-  - [x] Free text
+  - [x] Free Text
+  - [x] Single Choice
+  - [x] Multiple Choice
+  - [ ] Attribution (Zuordnungsfrage)
+
+## Answers / Correction
+- [ ] Auto grading
