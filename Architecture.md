@@ -6,7 +6,7 @@ The categorisation works the following way:
 
 |Onion Architecture| Our App |
 |--|--|
-|User Interace|View/Controller
+|User Interface|View/Controller
 |Application Services|Services|
 |Domain Model|Specs in Domain|
 |Interface|DB, GitHub auth|
