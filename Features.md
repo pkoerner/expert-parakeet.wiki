@@ -21,7 +21,7 @@
 
 ## Question / Question sets
 - Different question types ([#31](https://github.com/pkoerner/expert-parakeet/issues/31))
-  - [x] Free Text ([#4](https://github.com/pkoerner/expert-parakeet/issues/5))
+  - [x] Free Text ([#4](https://github.com/pkoerner/expert-parakeet/issues/4))
   - [x] Single Choice ([#2](https://github.com/pkoerner/expert-parakeet/issues/2))
   - [x] Multiple Choice ([#3](https://github.com/pkoerner/expert-parakeet/issues/3))
   - [ ] Attribution ([#5](https://github.com/pkoerner/expert-parakeet/issues/5))
