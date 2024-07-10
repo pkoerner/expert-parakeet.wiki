@@ -4,7 +4,7 @@
 - [x] Login/Authenticate via GitHub OAuth
   - Mapping of GitHub-Id <-> User-Id
 - [ ] Platform/Global-Roles (exact spec is TODO)
-  - An administrator can create courses and course iterations and everything else an administrator for a course iteration can do
+  - An administrator can create courses and course iterations ([#33](https://github.com/pkoerner/expert-parakeet/issues/33)) and everything else an administrator for a course iteration can do
   - Normal users can only do things in the course iterations they are a member of according to their role in it
 
 ## Course / Course iterations
