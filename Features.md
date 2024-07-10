@@ -34,8 +34,14 @@
   - problems:
     - this does not take into account the question set this question belongs to
     - this does not take into account previous answers for this question
-- [x] Student's view ([#10](https://github.com/pkoerner/expert-parakeet/issues/10))
-  - What about ([#28](https://github.com/pkoerner/expert-parakeet/issues/28))?
+- [x] View question set
+  - route is `/question-set/:id`
+  - missing features: a student wants to see their progress/points/corrections
+- [ ] Student's view(s) ([#10](https://github.com/pkoerner/expert-parakeet/issues/10) [#28](https://github.com/pkoerner/expert-parakeet/issues/28))
+  - routes are `/user-overview` and `/correction-overview`
+  - A student should be able to see what question sets they can answer, which they answered already and points/feedback for graded ones
+- [ ] Corrector's view ([#9](https://github.com/pkoerner/expert-parakeet/issues/9))
+  - route is `/correction-overview`
+  - A corrector should see ungraded answers
 - [ ] Auto grading ([#6](https://github.com/pkoerner/expert-parakeet/issues/6))
-- [x] Corrector's view ([#9](https://github.com/pkoerner/expert-parakeet/issues/9))
-  - [ ] Create new corrections ([#119](https://github.com/pkoerner/expert-parakeet/issues/119))
+- [ ] Create new corrections ([#119](https://github.com/pkoerner/expert-parakeet/issues/119))
