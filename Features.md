@@ -15,7 +15,7 @@
 - [ ] Roles for a user within a course iteration (only partially implemented, exact spec is TODO)
   - `student`: can answer question sets for the course iteration
   - `corrector`: can evaluate answered question sets for the course iteration
-  - `administrator`: can modify users ([#63](https://github.com/pkoerner/expert-parakeet/issues/63)) and question sets for the course iteration, can create questions and question sets
+  - `administrator`: can modify members ([#63](https://github.com/pkoerner/expert-parakeet/issues/63)) and question sets for the course iteration, can create questions and question sets
     - should only be able to modify "own" questions and question sets, but who owns a question? -> the course?
   - [ ] Only the relevant views are available ([#27](https://github.com/pkoerner/expert-parakeet/issues/27))
 
