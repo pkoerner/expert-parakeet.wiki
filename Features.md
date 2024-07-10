@@ -25,7 +25,7 @@
   - [x] Single Choice ([#2](https://github.com/pkoerner/expert-parakeet/issues/2))
   - [x] Multiple Choice ([#3](https://github.com/pkoerner/expert-parakeet/issues/3))
   - [ ] Attribution ([#5](https://github.com/pkoerner/expert-parakeet/issues/5))
-- [x] Create question ([#100](https://github.com/pkoerner/expert-parakeet/issues/100) [#114](https://github.com/pkoerner/expert-parakeet/issues/100))
+- [x] Create question ([#100](https://github.com/pkoerner/expert-parakeet/issues/100) [#114](https://github.com/pkoerner/expert-parakeet/issues/114))
 - [ ] Create question set ([#99](https://github.com/pkoerner/expert-parakeet/issues/99))
 
 ## Answers / Correction
