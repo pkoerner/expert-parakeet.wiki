@@ -34,8 +34,8 @@
   - problems:
     - this does not take into account the question set this question belongs to
     - this does not take into account previous answers for this question
+- [x] Student's view ([#10](https://github.com/pkoerner/expert-parakeet/issues/10))
+  - What about ([#28](https://github.com/pkoerner/expert-parakeet/issues/28))?
 - [ ] Auto grading ([#6](https://github.com/pkoerner/expert-parakeet/issues/6))
 - [x] Corrector's view ([#9](https://github.com/pkoerner/expert-parakeet/issues/9))
   - [ ] Create new corrections ([#119](https://github.com/pkoerner/expert-parakeet/issues/119))
-- [x] Student's view ([#10](https://github.com/pkoerner/expert-parakeet/issues/10))
-  - What about ([#28](https://github.com/pkoerner/expert-parakeet/issues/28))?
