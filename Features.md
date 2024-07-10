@@ -29,7 +29,7 @@
 - [ ] Create question set ([#99](https://github.com/pkoerner/expert-parakeet/issues/99))
 
 ## Answers / Correction
-- [ ] Answer question (partial)
+- [x] Answer question
   - route is `/question/:id`
   - problems:
     - this does not take into account the question set this question belongs to
