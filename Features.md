@@ -38,7 +38,8 @@
 - Student's view ([#10](https://github.com/pkoerner/expert-parakeet/issues/10) [#28](https://github.com/pkoerner/expert-parakeet/issues/28))
   - [x] A student should be able to see the course iterations they are a member of (`/user-overview`)
   - [x] A student should be able to see what question sets they can answer (`/user-overview`)
-  - [ ] A student should be able to see what question sets they answered already
+  - [x] A student should be able to answer questions (`/question/:id`)
+  - [ ] A student should be able to see what question sets they answered already (and how)
   - [x] A student should be able to see points/feedback for graded answers (`/correction-overview`)
 - Corrector's view
   - [x] A corrector should be able to see answers they have already graded (`/correction-overview`)
