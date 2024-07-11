@@ -35,7 +35,7 @@
     - this does not take into account the question set this question belongs to
     - this does not take into account previous answers for this question
 - [x] View question set (route is `/question-set/:id`, reachable from `user-overview`)
-- Student's view(s) ([#10](https://github.com/pkoerner/expert-parakeet/issues/10) [#28](https://github.com/pkoerner/expert-parakeet/issues/28))
+- Student's view ([#10](https://github.com/pkoerner/expert-parakeet/issues/10) [#28](https://github.com/pkoerner/expert-parakeet/issues/28))
   - [x] A student should be able to see the course iterations they are a member of (`/user-overview`)
   - [x] A student should be able to see what question sets they can answer (`/user-overview`)
   - [ ] A student should be able to see what question sets they answered already
