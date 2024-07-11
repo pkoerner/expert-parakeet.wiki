@@ -40,7 +40,7 @@
   - [x] A student should be able to see what question sets they can answer (`/user-overview`)
   - [x] A student should be able to answer questions (`/question/:id`)
   - [ ] A student should be able to see what question sets they answered already (and how)
-  - [x] A student should be able to see points/feedback for graded answers (`/correction-overview`)
+  - [x] A student should be able to see points/feedback for graded answers (`/correction-overview` and `/user-overview`)
 - Corrector's view
   - [x] A corrector should be able to see answers they have already graded (`/correction-overview`)
   - [ ] A corrector should be able to see a list of ungraded answers ([#9](https://github.com/pkoerner/expert-parakeet/issues/9))
