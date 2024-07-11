@@ -30,19 +30,20 @@
 
 ## Answers / Correction
 - [x] Answer question
-  - route is `/question/:id`
+  - route is `/question/:id`, reachable from `/question-set/:id`
   - problems:
     - this does not take into account the question set this question belongs to
     - this does not take into account previous answers for this question
 - [x] View question set
-  - route is `/question-set/:id`
-  - missing features: a student wants to see their progress/points/corrections
-- [ ] Student's view(s) ([#10](https://github.com/pkoerner/expert-parakeet/issues/10) [#28](https://github.com/pkoerner/expert-parakeet/issues/28))
-  - routes are `/user-overview` and `/correction-overview`
-  - A student should be able to see what question sets they can answer, which they answered already and points/feedback for graded ones
-- [ ] Corrector's view ([#9](https://github.com/pkoerner/expert-parakeet/issues/9))
-  - route is `/correction-overview`
-  - A corrector should see a list of ungraded answers
-  - A corrector should be able to grade an answer
+  - route is `/question-set/:id`, reachable from `user-overview`
+- Student's view(s) ([#10](https://github.com/pkoerner/expert-parakeet/issues/10) [#28](https://github.com/pkoerner/expert-parakeet/issues/28))
+  - [x] A student should be able to see the course iterations they are a member of (`/user-overview`)
+  - [x] A student should be able to see what question sets they can answer (`/user-overview`)
+  - [ ] A student should be able to see what question sets they answered already
+  - [x] A student should be able to see points/feedback for graded answers (`/correction-overview`)
+- Corrector's view ([#9](https://github.com/pkoerner/expert-parakeet/issues/9))
+  - [x] A corrector should see answers they have already graded (`/correction-overview`)
+  - [ ] A corrector should see a list of ungraded answers
+  - [ ] A corrector should be able to grade an answer ([#133](https://github.com/pkoerner/expert-parakeet/issues/133) adds `/new-correction`)
 - [ ] Auto grading ([#6](https://github.com/pkoerner/expert-parakeet/issues/6))
 - [ ] Create new corrections ([#119](https://github.com/pkoerner/expert-parakeet/issues/119))
