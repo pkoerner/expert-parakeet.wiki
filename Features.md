@@ -42,6 +42,7 @@
   - A student should be able to see what question sets they can answer, which they answered already and points/feedback for graded ones
 - [ ] Corrector's view ([#9](https://github.com/pkoerner/expert-parakeet/issues/9))
   - route is `/correction-overview`
-  - A corrector should see ungraded answers
+  - A corrector should see a list of ungraded answers
+  - A corrector should be able to grade an answer
 - [ ] Auto grading ([#6](https://github.com/pkoerner/expert-parakeet/issues/6))
 - [ ] Create new corrections ([#119](https://github.com/pkoerner/expert-parakeet/issues/119))
