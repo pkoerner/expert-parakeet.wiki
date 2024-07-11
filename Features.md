@@ -40,8 +40,8 @@
   - [x] A student should be able to see what question sets they can answer (`/user-overview`)
   - [ ] A student should be able to see what question sets they answered already
   - [x] A student should be able to see points/feedback for graded answers (`/correction-overview`)
-- Corrector's view ([#9](https://github.com/pkoerner/expert-parakeet/issues/9))
+- Corrector's view
   - [x] A corrector should be able to see answers they have already graded (`/correction-overview`)
-  - [ ] A corrector should be able to see a list of ungraded answers
+  - [ ] A corrector should be able to see a list of ungraded answers ([#9](https://github.com/pkoerner/expert-parakeet/issues/9))
   - [ ] A corrector should be able to grade an answer ([#119](https://github.com/pkoerner/expert-parakeet/issues/119), [#133](https://github.com/pkoerner/expert-parakeet/issues/133) adds `/new-correction`)
 - [ ] Auto grading ([#6](https://github.com/pkoerner/expert-parakeet/issues/6))
