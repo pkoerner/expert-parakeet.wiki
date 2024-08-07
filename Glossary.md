@@ -26,4 +26,5 @@
 | correction               | A pair of a grading and a feedback given by a corrector to a certain answer.                                             |                                                             |
 | correction-set           | A collection of corrections of which correspond to a answer-set provided by the student.                                 | Automatic back reference to question-set. (Not implemented) |
 | administrator            | A user that is able to create and edit question-sets.                                                                    |                                                             |
+| solution | A possible solution statement used for single-/multiple-choice questions. It also has an id.                                                                    |                                                             |
 
