@@ -18,7 +18,7 @@ Wir brauchen eine neue Tabelle "Assignments". Diese enthält die Answer-Id der A
 Wir löschen den "Corrector" aus der Tabelle "Corrections", da wir die Zuweisung über die Tabelle "Assignments" machen.
 Die Queue enthält Elemente aus der Tabelle "Answers", die nicht in "Assignments" sind.
 Eine Queue gibt es nur für Freitextaufgaben.
-/
+
 On 07.07 we decided to implement a queue.
 
 We also considered the following:
@@ -28,5 +28,3 @@ We need a new table “Assignments”. This contains the answer ID of the answer
 We delete the “Corrector” from the ‘Corrections’ table, as we make the assignment via the “Assignments” table.
 The queue contains elements from the “Answers” table that are not in “Assignments”.
 There is only a queue for free text assignments.
-
-Translated with [DeepL.com](https://www.deepl.com/?utm_campaign=product&utm_source=web_translator&utm_medium=web&utm_content=copy_free_translation) (free version)
