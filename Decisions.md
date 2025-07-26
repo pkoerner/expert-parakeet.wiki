@@ -1,14 +1,18 @@
+# Who is the owner of questions?
 To document the decisions we made, we have decided to use a decision matrix and upload them to this page.
 
 This is our matrix for deciding who is the owner of questions. We came to the conclusion that it should be the course. 
 ![Decision matrix for how questions relate to other entities](https://github.com/pkoerner/expert-parakeet/blob/main/doc/decision-matrix-questions.png)
 
+# What is the procedure for corrections in the queue?
 Ablauf der Korrekturen in der Queue (Process of corrections in the queue):
-![Process of corrections in the queue](https://github.com/pkoerner/expert-parakeet/blob/main/doc/Ablauf Korrekturen in Queue.png)
+![Procedure of corrections in the queue](https://github.com/pkoerner/expert-parakeet/blob/main/doc/Ablauf Korrekturen in Queue.png)
 
+# How to assign corrections?
 Das ist unsere Decision-Matrix um die Zuweisung von Korrekturen festzulegen (This is our matrix for deciding how to assign corrections):
 ![Decision matrix for assigning corrections](https://github.com/pkoerner/expert-parakeet/blob/main/doc/decision-matrix-corrections.png)
 
+# General information about the queue
 Am 07.07 haben wir uns dazu entschieden eine Queue umzusetzen.
 
 Außerdem haben wir uns folgendes überlegt:
