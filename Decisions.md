@@ -17,8 +17,8 @@ On 07.07 we decided to implement a queue.
 
 We also considered the following:
 
-We have all answers in the database.
-We need a new table “Assignments”. This contains the answer ID of the answer and the user ID of the corrector.
-We delete the “Corrector” from the ‘Corrections’ table, as we make the assignment via the “Assignments” table.
-The queue contains elements from the “Answers” table that are not in “Assignments”.
-There is only a queue for free text assignments.
+* We have all answers in the database.
+* We need a new table “Assignments”. This contains the answer ID of the answer and the user ID of the corrector.
+* We delete the “Corrector” from the ‘Corrections’ table, as we make the assignment via the “Assignments” table.
+* The queue contains elements from the “Answers” table that are not in “Assignments”.
+* There is only a queue for free text assignments.
