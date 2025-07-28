@@ -6,6 +6,7 @@ This is our matrix for deciding who is the owner of questions. We came to the co
 
 # What is the procedure for corrections in the queue?
 Procedure of corrections in the queue:
+
 ![Procedure of corrections in the queue](https://github.com/pkoerner/expert-parakeet/blob/main/doc/corrections-in-queue.png)
 
 # How to assign corrections?
