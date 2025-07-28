@@ -5,7 +5,8 @@ This is our matrix for deciding who is the owner of questions. We came to the co
 ![Decision matrix for how questions relate to other entities](https://github.com/pkoerner/expert-parakeet/blob/main/doc/decision-matrix-questions.png)
 
 # What is the procedure for corrections in the queue?
-Procedure of corrections in the queue:\n
+Procedure of corrections in the queue:  
+
 ![Procedure of corrections in the queue](https://github.com/pkoerner/expert-parakeet/blob/main/doc/corrections-in-queue.png)
 
 # How to assign corrections?
